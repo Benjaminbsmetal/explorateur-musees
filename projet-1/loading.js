@@ -52,7 +52,7 @@ export function stateMessage(state) {
     console.log("empty");
     // Ce message indique que la réponse ne contient aucun musée.
     return 'Aucun musée à afficher.';
-}
+  }
   return '';
 }
 

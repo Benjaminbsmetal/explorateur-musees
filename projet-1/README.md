@@ -20,20 +20,16 @@ https://www.data.gouv.fr/datasets/musees-de-france-base-museofile
 
 ## How to run it
 
-Run the project with a local server, for example:
-
-`http://127.0.0.1:5500/index.html`
+[LINK] : (http://127.0.0.1:3000/explorateur-musees/index.html?vscode-livepreview=true)
 
 ## Tests
 
-Run the tests with:
-
-`node --test`
+`node --test projet-1.test.js`
 
 ## Teamwork
 
-Done in pairs: The first pairing with Gabin.O up to US-3.<br>
-The second with Benjamin G.
+Done in pairs: The first pairing with Gabin.O up to US-3 [Github link] (https://github.com/gabinory).<br>
+The second with Benjamin G. [Github link] (https://github.com/nagas-monk). <br>
 
 ## AI usage
 
