@@ -1,0 +1,230 @@
+/* Project #1 — a simple, readable style. Change it as you like. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+
+
+
+:root {
+  --couleur-texte: #1c1e21;
+  --couleur-fond: #ffffff;
+  --couleur-surface: #f6f7f9;
+  --couleur-bordure: #8a8f98;
+  --couleur-accent: #1f5fbf;
+  --couleur-erreur: #b91c1c;
+  --espace-1: 0.5rem;
+  --espace-2: 1rem;
+  --espace-3: 1.5rem;
+}
+
+
+
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--couleur-texte);
+  background: var(--couleur-fond);
+}
+
+
+
+
+.entete,
+.contenu,
+.pied {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: var(--espace-2);
+}
+
+
+
+
+.entete h1 {
+  margin-bottom: 0;
+}
+
+
+
+
+.recherche label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: var(--espace-1);
+}
+
+
+
+
+.recherche-ligne {
+  display: flex;
+  gap: var(--espace-1);
+}
+
+
+
+
+.recherche input {
+  flex: 1;
+  min-width: 0;
+  padding: var(--espace-1);
+  font: inherit;
+  border: 2px solid var(--couleur-bordure);
+  border-radius: 6px;
+}
+
+
+
+
+button {
+  padding: var(--espace-1) var(--espace-2);
+  font: inherit;
+  color: #ffffff;
+  background: var(--couleur-accent);
+  border: 2px solid var(--couleur-accent);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--couleur-accent);
+  outline-offset: 2px;
+}
+
+
+
+
+.erreur {
+  min-height: 1.5em;
+  color: var(--couleur-erreur);
+  font-weight: 700;
+}
+
+
+
+
+.resume {
+  font-weight: 700;
+}
+
+
+
+
+.liste {
+  padding: 0;
+  list-style: none;
+}
+
+
+
+
+.liste li {
+  display: flex;
+  align-items: center;
+  gap: var(--espace-1);
+  padding: var(--espace-1) 0;
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+
+
+
+/* Ce bloc met en évidence le lien d'un musée placé dans les favoris. */
+.liste li.favoris-actifs a {
+  color: var(--couleur-fond);
+  background-color: var(--couleur-accent);
+  padding: var(--espace-1) var(--espace-2);
+  border: 2px solid var(--couleur-accent);
+}
+/* Ce bloc règle l'apparence générale des boutons placés dans une ligne. */
+.liste li button {
+  width: 100%;
+  text-align: left;
+  color: var(--couleur-texte);
+  background: var(--couleur-surface);
+  border-color: var(--couleur-surface);
+}
+/* Ce bloc place et habille le bouton des favoris à droite de chaque musée. */
+.liste li .favoris {
+  width: auto;
+  flex: 0 0 auto;
+  margin-left: auto;
+  white-space: nowrap;
+  text-align: center;
+  background-color: var(--couleur-accent);
+  border-radius: 10px;
+  color: var(--couleur-fond);
+}
+
+
+.detail:not(:empty) {
+  margin-top: var(--espace-3);
+  padding: var(--espace-2);
+  background: var(--couleur-surface);
+  border-left: 4px solid var(--couleur-accent);
+}
+
+
+
+
+.pied {
+  font-size: 0.9rem;
+}
+
+
+
+
+/*Liste des musées*/
+a {
+  font-weight: bold;
+  color: var(--couleur-texte);
+  border-radius: 5px;
+  padding: 3px;
+}
+
+
+
+
+a:hover{
+  background-color: #a3b6d3;
+  transition: background-color 0.3s;
+}
+
+
+
+
+a:focus-visible{
+  outline: 3px solid #76a7eb;   
+  outline-offset: 3px;
+}
+
+
+
+
+/*En-tete qui se glisse*/
+.entete{
+  background-color: var(--couleur-fond);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+
+
+
+/*Liste déroulante*/
+#departement{
+  font-size: 17px;
+  border-radius: 5px;
+  font-weight: bold;
+  background-color: rgb(233, 227, 227);
+}
