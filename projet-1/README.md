@@ -5,6 +5,12 @@
 ## What it does
 
 <!-- One or two sentences: what a visitor can do with this page. -->
+A page for browsing the 34 "Museums of France" (museums with official French state recognition) in Brittany.<br>
+
+- Browse the list of museums.
+- Search for museums.
+- View museum details.
+- Access museum data through an API.
 
 ## Data source and licence
 
@@ -14,12 +20,23 @@ https://www.data.gouv.fr/datasets/musees-de-france-base-museofile
 
 ## How to run it
 
-Open the folder in VS Code, then open `index.html` with Live Preview.
+Run the project with a local server, for example:
+
+`http://127.0.0.1:5500/index.html`
 
 ## Tests
 
-`node --test projet-1.test.js`
+Run the tests with:
+
+`node --test`
+
+## Teamwork
+
+Done in pairs: The first pairing with Gabin.O up to US-3.<br>
+The second with Benjamin G.
 
 ## AI usage
 
-<!-- Tools used and what for, or "none". -->
+Tools used : <br>
+The duck :[cs50.ai](https://cs50.ai/chat)<br>
+The website for my training courses : [DWWM 2026-2027](https://kevinbdx35.github.io/dwwm-2026-2027/)
