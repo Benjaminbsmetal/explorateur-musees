@@ -28,11 +28,12 @@ https://www.data.gouv.fr/datasets/musees-de-france-base-museofile
 
 ## Teamwork
 
-Done in pairs: The first pairing with Gabin.O up to US-3 [Github link] (https://github.com/gabinory).<br>
+Done in pairs :<br>
+The first pairing with Gabin.O up to US-3 [Github link] (https://github.com/gabinory).<br>
 The second with Benjamin G. [Github link] (https://github.com/nagas-monk). <br>
 
 ## AI usage
 
 Tools used : <br>
-The duck :[cs50.ai](https://cs50.ai/chat)<br>
-The website for my training courses : [DWWM 2026-2027](https://kevinbdx35.github.io/dwwm-2026-2027/)
+- The duck :[cs50.ai](https://cs50.ai/chat)<br>
+- The website for my training courses : [DWWM 2026-2027](https://kevinbdx35.github.io/dwwm-2026-2027/)
