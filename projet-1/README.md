@@ -1,6 +1,7 @@
 # Brittany museums explorer
 
 <!-- Write this README in English. Keep it short and up to date. -->
+Live site : (https://benjaminbsmetal.github.io/explorateur-musees/)
 
 ## What it does
 
