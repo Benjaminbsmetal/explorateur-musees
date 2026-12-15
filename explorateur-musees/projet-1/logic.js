@@ -103,7 +103,7 @@ export function countByDepartment(museums) {
 export function resultSummary(count, total) {
   // Aucun musée ne correspond à la recherche.
   if (count === 0) {
-    return 'Aucun musée ne correspond.';  
+    return 'Aucun musée ne correspond.';
   }
 
   // Un seul musée correspond à la recherche.

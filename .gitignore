@@ -1,0 +1,5 @@
+
+# Archives à ne pas versionner
+*.zip
+*.bundle
+*.tar.gz

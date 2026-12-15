@@ -203,7 +203,7 @@ a:hover{
 
 
 a:focus-visible{
-  outline: 3px solid #76a7eb;   
+  outline: 3px solid #76a7eb;
   outline-offset: 3px;
 }
 

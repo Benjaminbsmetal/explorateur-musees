@@ -1,0 +1,113 @@
+[33mcommit 1f6335947e2459c8b055663638e2fd106b74b037[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;32msauvegarde-main[m[33m)[m
+Author: Benjaminbsmetal <suasbenjamin@yahoo.fr>
+Date:   Thu Dec 10 15:32:01 2026 +0100
+
+    mise à jour journal de veille
+
+ .vscode/settings.json                              |   2 [32m+[m[31m-[m
+ dwwm-soutien                                       |   2 [32m+[m[31m-[m
+ dwwm-tp                                            |   2 [32m+[m[31m-[m
+ explorateur-musees-git-backup/COMMIT_EDITMSG       |   1 [32m+[m
+ explorateur-musees-git-backup/HEAD                 |   1 [32m+[m
+ explorateur-musees-git-backup/config               |  13 [32m++[m
+ explorateur-musees-git-backup/description          |   1 [32m+[m
+ .../hooks/applypatch-msg.sample                    |  15 [32m++[m
+ .../hooks/commit-msg.sample                        |  74 [32m+++++++++[m
+ .../hooks/fsmonitor-watchman.sample                | 168 [32m++++++++++++++++++++[m
+ .../hooks/post-update.sample                       |   8 [32m+[m
+ .../hooks/pre-applypatch.sample                    |  14 [32m++[m
+ .../hooks/pre-commit.sample                        |  49 [32m++++++[m
+ .../hooks/pre-merge-commit.sample                  |  13 [32m++[m
+ .../hooks/pre-push.sample                          |  53 [32m+++++++[m
+ .../hooks/pre-rebase.sample                        | 169 [32m+++++++++++++++++++++[m
+ .../hooks/pre-receive.sample                       |  24 [32m+++[m
+ .../hooks/prepare-commit-msg.sample                |  42 [32m+++++[m
+ .../hooks/push-to-checkout.sample                  |  78 [32m++++++++++[m
+ .../hooks/sendemail-validate.sample                |  77 [32m++++++++++[m
+ explorateur-musees-git-backup/hooks/update.sample  | 128 [32m++++++++++++++++[m
+ explorateur-musees-git-backup/index                | Bin [31m0[m -> [32m1593[m bytes
+ explorateur-musees-git-backup/info/exclude         |   6 [32m+[m
+ explorateur-musees-git-backup/logs/HEAD            |   1 [32m+[m
+ explorateur-musees-git-backup/logs/refs/heads/main |   1 [32m+[m
+ .../logs/refs/remotes/origin/main                  |   1 [32m+[m
+ .../18/6afe2ef8916e12b640c1c52176b88131799da4      | Bin [31m0[m -> [32m422[m bytes
+ .../57/8f30d98d557ae136017eaabcf60f9b29ddc7ad      | Bin [31m0[m -> [32m756[m bytes
+ .../6c/0a534341a4dbcb2a4885f612c701a809ea7bdf      |   2 [32m+[m
+ .../74/75405573d858a2a73360df5fe909e918c406e8      | Bin [31m0[m -> [32m51[m bytes
+ .../76/502e7589f4fe7aacdc109bd59ef0883c4d7046      | Bin [31m0[m -> [32m999[m bytes
+ .../79/106a8702fa0d19d0814c1ba967cc0f8a442fdb      | Bin [31m0[m -> [32m886[m bytes
+ .../7c/1c425feac9a3edd7574e9ba5bdae06c5c4f847      | Bin [31m0[m -> [32m223[m bytes
+ .../8c/41680a9aae904c511e8e58f6f8e5105268920e      | Bin [31m0[m -> [32m90[m bytes
+ .../8c/69664ae805857624d220213a25ea76558ab668      | Bin [31m0[m -> [32m60[m bytes
+ .../8d/74f4c789141223d62a1862c4fe3485e21db24f      |   3 [32m+[m
+ .../8d/e0a462daf36345df899faba6230f566a7446b7      | Bin [31m0[m -> [32m802[m bytes
+ .../93/734d7499538a17dba4de529ff9104359e46736      | Bin [31m0[m -> [32m55[m bytes
+ .../a1/85acc3c6986286b221e8bb9742f699f33c87d3      | Bin [31m0[m -> [32m663[m bytes
+ .../a1/9e07fb0422fac0c50eebe700baf5e8edb4d0bc      | Bin [31m0[m -> [32m46321[m bytes
+ .../a4/2f71a15e777082f22db60ad3621a26c5cd0e5b      | Bin [31m0[m -> [32m694[m bytes
+ .../b7/5d56db778eda4aa4e5d7d24f9a0d85f0deda7a      | Bin [31m0[m -> [32m123[m bytes
+ .../cc/e2c8d1f20f30d13fefb3c15b3d6660fbf655fb      | Bin [31m0[m -> [32m511[m bytes
+ .../e3/e5074203199f51249ce691af3fa7c3436c2213      |   6 [32m+[m
+ .../eb/1a9f88e73e3afaa882d291feaed229b28574ec      |   4 [32m+[m
+ .../ee/be203b5e7dd797d90af5d29b1dd25a216e47d4      | Bin [31m0[m -> [32m187[m bytes
+ .../f1/406580a4751f31b37ae9746ce1f0423315be50      | Bin [31m0[m -> [32m46320[m bytes
+ explorateur-musees-git-backup/refs/heads/main      |   1 [32m+[m
+ .../refs/remotes/origin/main                       |   1 [32m+[m
+ journal-de-veille-git-backup/.COMMIT_EDITMSG.swp   | Bin [31m0[m -> [32m12288[m bytes
+ journal-de-veille-git-backup/.MERGE_MSG.swp        | Bin [31m0[m -> [32m12288[m bytes
+ journal-de-veille-git-backup/COMMIT_EDITMSG        |   1 [32m+[m
+ journal-de-veille-git-backup/FETCH_HEAD            |   0
+ journal-de-veille-git-backup/HEAD                  |   1 [32m+[m
+ journal-de-veille-git-backup/ORIG_HEAD             |   1 [32m+[m
+ journal-de-veille-git-backup/config                |  20 [32m+++[m
+ journal-de-veille-git-backup/description           |   1 [32m+[m
+ .../hooks/applypatch-msg.sample                    |  15 [32m++[m
+ .../hooks/commit-msg.sample                        |  74 [32m+++++++++[m
+ .../hooks/fsmonitor-watchman.sample                | 168 [32m++++++++++++++++++++[m
+ .../hooks/post-update.sample                       |   8 [32m+[m
+ .../hooks/pre-applypatch.sample                    |  14 [32m++[m
+ .../hooks/pre-commit.sample                        |  49 [32m++++++[m
+ .../hooks/pre-merge-commit.sample                  |  13 [32m++[m
+ journal-de-veille-git-backup/hooks/pre-push.sample |  53 [32m+++++++[m
+ .../hooks/pre-rebase.sample                        | 169 [32m+++++++++++++++++++++[m
+ .../hooks/pre-receive.sample                       |  24 [32m+++[m
+ .../hooks/prepare-commit-msg.sample                |  42 [32m+++++[m
+ .../hooks/push-to-checkout.sample                  |  78 [32m++++++++++[m
+ .../hooks/sendemail-validate.sample                |  77 [32m++++++++++[m
+ journal-de-veille-git-backup/hooks/update.sample   | 128 [32m++++++++++++++++[m
+ journal-de-veille-git-backup/index                 | Bin [31m0[m -> [32m217[m bytes
+ journal-de-veille-git-backup/info/exclude          |   6 [32m+[m
+ journal-de-veille-git-backup/logs/HEAD             |   8 [32m+[m
+ .../logs/refs/heads/ajout-liens                    |   2 [32m+[m
+ journal-de-veille-git-backup/logs/refs/heads/main  |   5 [32m+[m
+ .../logs/refs/remotes/origin/HEAD                  |   1 [32m+[m
+ .../logs/refs/remotes/origin/ajout-liens           |   1 [32m+[m
+ .../logs/refs/remotes/origin/main                  |   5 [32m+[m
+ .../02/d8226a62afe2f3ca16d6c4a56c5ceffe9d95e5      | Bin [31m0[m -> [32m212[m bytes
+ .../03/bb49fe0183dde66bc77856395857dbe065cc97      | Bin [31m0[m -> [32m33[m bytes
+ .../12/ec379e21948915899ee1a6cca0512d7a4b49e1      |   1 [32m+[m
+ .../28/d41cd5c0c1d19ed620347a4e1ce3f206ecaf17      | Bin [31m0[m -> [32m88[m bytes
+ .../39/92759d5c475fd6c7b24cb71c6ea7b6203095b7      |   2 [32m+[m
+ .../3e/dc2600eea4b68c5218b7cb0af31efcd86b6a8a      | Bin [31m0[m -> [32m905[m bytes
+ .../47/30ba318957ae2cca0f4169b142309334904316      | Bin [31m0[m -> [32m759[m bytes
+ .../4b/cca73abc483418407d319b63e284668b910ab0      | Bin [31m0[m -> [32m447[m bytes
+ .../4f/68575a312a9380b36ec7032a7d60a056090fe2      | Bin [31m0[m -> [32m88[m bytes
+ .../6d/9c24c81473954a5b790460b5e91ac505cce6b9      | Bin [31m0[m -> [32m2899[m bytes
+ .../7f/69a44c4bc965355fee71374b22356c167a7f3b      | Bin [31m0[m -> [32m503[m bytes
+ .../83/01d4b382829fbd9e64cbd54169675d5b9eafab      | Bin [31m0[m -> [32m88[m bytes
+ .../8f/d654686bce1880c711a1144d5108c522f34779      | Bin [31m0[m -> [32m159[m bytes
+ .../9a/dd09c22f0acfe01c23029f39429b516cc745c4      | Bin [31m0[m -> [32m175[m bytes
+ .../9b/c84ec8b9a659d9f17796797687a88fd1c1acb8      | Bin [31m0[m -> [32m665[m bytes
+ .../c4/0204ed6c0f845d8314f589c63e87de3cedfe43      |   2 [32m+[m
+ .../ce/ae3f2d967882ea02c5c887eaacb7aa08fe5180      |   1 [32m+[m
+ .../d4/1510d11f21b1c969e55d30fa55651408b013e7      | Bin [31m0[m -> [32m88[m bytes
+ .../d7/acadc54649503bd5ac9f95e0d6449db266b670      | Bin [31m0[m -> [32m87[m bytes
+ .../de/e66c0760f9f4364a9c0225c95a6dc36a5ae734      | Bin [31m0[m -> [32m88[m bytes
+ .../ec/21c9cbabd3168f226520f81eab9fdb225b4146      | Bin [31m0[m -> [32m88[m bytes
+ .../ec/ab7e3879437d07f38a94ca5800e7638960ebb2      | Bin [31m0[m -> [32m609[m bytes
+ .../refs/heads/ajout-liens                         |   1 [32m+[m
+ journal-de-veille-git-backup/refs/heads/main       |   1 [32m+[m
+ .../refs/remotes/origin/HEAD                       |   1 [32m+[m
+ .../refs/remotes/origin/ajout-liens                |   1 [32m+[m
+ .../refs/remotes/origin/main                       |   1 [32m+[m
+ 106 files changed, 1932 insertions(+), 3 deletions(-)

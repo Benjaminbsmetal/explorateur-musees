@@ -1,0 +1,17 @@
+import {loadMuseumOrFail} from '../data/museum-db.js';
+
+// async la fonction a le droit d'attendre
+export async function museumCity(id){
+    // try la ligne await peut echouer
+    try{
+        // await : on attend le musee demande
+        const museum = await loadMuseumOrFail(id);
+        // la ville du musee
+        return museum.Ville;
+    }catch(error){
+        // la promesse a echoue : la cause, pour le developpeur
+        console.log(error.message);
+        //Un message clair, pour le visiteur
+        return `Musée introuvable.`;
+    }
+}
