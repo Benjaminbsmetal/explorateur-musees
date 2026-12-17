@@ -48,3 +48,7 @@ button:focus-visible {
 }
 
 /* Trou 4 : écrivez la classe .conseil sous cette ligne. */
+.conseil {
+  color: #525860;
+  font-size: 0.9rem;
+} 

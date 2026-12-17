@@ -4,13 +4,15 @@
 // readVisits(text) reçoit ce que renvoie localStorage.getItem : un texte JSON, ou null.
 // Lancez les tests : npx vitest run j1b-musees-visites.test.js
 
+
 export function addVisit(visits, id) {
   // Déjà visité : une copie, sans rien ajouter
   if (visits.includes(id)) {
     return [...visits];
   }
-  // Trou 1 : renvoyez un nouveau tableau, les visites puis id (spread).
-  return [];
+
+  // Trou 1 : nouveau tableau avec les visites puis id
+  return [...visits, id];
 }
 
 export function readVisits(text) {
@@ -18,6 +20,7 @@ export function readVisits(text) {
   if (text === null) {
     return [];
   }
-  // Trou 2 : renvoyez le tableau obtenu avec JSON.parse(text).
-  return ['?'];
+
+  // Trou 2 : convertir le texte JSON en tableau
+  return JSON.parse(text);
 }
