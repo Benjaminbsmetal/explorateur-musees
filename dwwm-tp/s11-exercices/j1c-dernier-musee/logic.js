@@ -1,7 +1,14 @@
 export function lastVisit(museum) {
-    if (visits.include(id, nam));
-return {id, name}
+  return {
+    id: museum.Identifiant,
+    name: museum.Nom_officiel,
+  };
 }
 
+export function readLast(text) {
+  if (text === null) {
+    return null;
+  }
 
-export function readLast(text) {}
+  return JSON.parse(text);
+}

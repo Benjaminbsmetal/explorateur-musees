@@ -48,3 +48,7 @@ button:focus-visible {
 }
 
 /* Écrivez votre classe sous cette ligne. */
+.dernier {
+  border-left: 4px solid #1f5fbf;
+  padding-left: 0.5rem;
+}

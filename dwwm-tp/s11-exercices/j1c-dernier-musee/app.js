@@ -2,6 +2,7 @@
 // L'affichage est déjà écrit. Vous créez logic.js, puis vous écrivez les lignes qui gardent le dernier musée.
 import { MUSEUMS } from '../data/musees-bretagne.js';
 // Step 4 of CONSIGNE.md: import lastVisit and readLast from ./logic.js on the next line.
+import { lastVisit, readLast  } from './logic.js';
 
 // One key per page: every page opened with Live Preview shares the same localStorage.
 const KEY = 'j1c-dernier';
@@ -12,11 +13,13 @@ const clearButton = document.querySelector('#vider');
 const museums = MUSEUMS.filter((museum) => museum.Departement === "Côtes-d'Armor");
 
 // The last museum clicked, or null.
-let last = null;
+let last = readLast(localStorage.getItem(KEY));
 
 // A click on a museum calls this function.
 function choose(museum) {
   // Write your code here (CONSIGNE.md, step 4).
+  last = lastVisit(museum);
+  localStorage.setItem(KEY, JSON.stringify(last));
   showLast();
 }
 
