@@ -35,14 +35,42 @@ showSummary();
 
 // Already written: the button "Tout retirer" empties the favourites of the page.
 clearButton.addEventListener('click', () => {
-  // Étape 3 : une ligne à ajouter ici, avec son commentaire.
+  // Étape 3 : pas de doublon et tout retirer.
+    // removeItem : efface ce qui est rangé sous la clé KEY
+  localStorage.removeItem(KEY);
   favorites = [];
   showSummary();
 });
 
 // Étape 1 — Un clic sur un musée appelle cette fonction.
+// enregistret
 function choose(id) {
-  // Étape 1 : écrivez ici.
+  // deja dans les favoris, on ne l'ajoute pas 2 fois
+  if (favorites.includes(id)){
+    return;
+  }
+  // Spread : un nouveau tableau, avec cet identifiant en plus
+  favorites = [...favorites, id];
+  // JSON.stringify : le tableau devient un texte
+  const text = JSON.stringify(favorites);
+  // setItem : range ce texte dans le navigateur, sous KEY
+  localStorage.setItem(KEY, text);
+  // Met à jour le résumé de la page
+  showSummary();
 }
 
+
+
 // Étape 2 — sous cette ligne : la fonction loadFavorites().
+// Relit les favoris rangés dans le navigateur
+function loadFavorites() {
+  // getItem : le texte rangé sous KEY, ou null si rien
+  const text = localStorage.getItem(KEY);
+  // Rien d'enregistré : on part d'un tableau vide
+  if (text === null) {
+    // Un tableau vide : aucun favori
+    return [];
+  }
+  // JSON.parse : le texte redevient un tableau
+  return JSON.parse(text);
+}

@@ -20,11 +20,16 @@ const clearButton = document.querySelector('#vider');
 const museums = MUSEUMS.filter((museum) => museum.Departement === 'Ille-et-Vilaine');
 
 // Ligne A : remplacez [] par les favoris enregistrés.
-let favorites = [];
+// Au chargement : les favoris enregistrés sous KEY
+let favorites = readFavorites(localStorage.getItem(KEY));
 
 // A click on a museum calls this function.
 function choose(id) {
   // Lignes B : ajoutez le favori, puis enregistrez.
+    // Un nouveau tableau, avec ce musée en plus
+  favorites = addFavorite(favorites, id);
+  // Le tableau, écrit en JSON, rangé sous KEY
+  localStorage.setItem(KEY, JSON.stringify(favorites));
   showPage();
 }
 
