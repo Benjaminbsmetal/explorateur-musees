@@ -1,0 +1,52 @@
+/* Défi de la semaine 11 - la Ligue du Préau : la feuille de style. */
+
+/* Fourni : la police du texte, en normal (400) */
+@font-face {
+  font-family: "Barlow";
+  src: url("fonts/Barlow-Regular-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+/* Fourni : la police du texte, en semi-gras (600) */
+@font-face {
+  font-family: "Barlow";
+  src: url("fonts/Barlow-SemiBold-latin.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+/* Fourni : la police étroite des titres et des chiffres, en semi-gras (600) */
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("fonts/BarlowCondensed-SemiBold-latin.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+/* Fourni : la même police étroite, en gras (700) */
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("fonts/BarlowCondensed-Bold-latin.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Fourni : les couleurs et les espaces du guide de style */
+:root {
+  --couleur-beton: #e7eaee;
+  --couleur-blanc: #f8f9fb;
+  --couleur-nuit: #0b1630;
+  --couleur-surface: #16264a;
+  --couleur-trait: #2a3f6b;
+  --couleur-filet: #c5ccd8;
+  --couleur-texte: #eef2fa;
+  --couleur-doux: #a3b3d1;
+  --couleur-gris: #4a5670;
+  --couleur-citron: #e4ec5c;
+  --espace-petit: 0.5rem;
+  --espace-moyen: 1rem;
+  --espace-grand: 2rem;
+}
+
+/* Palier 1 : écrivez vos règles sous cette ligne, une étape à la fois. */

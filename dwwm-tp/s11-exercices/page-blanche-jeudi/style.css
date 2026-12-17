@@ -1,0 +1,10 @@
+/* Already written: you only write app.js. */
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  margin: 2rem;
+}
+
+#resume {
+  font-weight: bold;
+}

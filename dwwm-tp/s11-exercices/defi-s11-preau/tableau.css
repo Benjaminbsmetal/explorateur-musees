@@ -1,0 +1,79 @@
+/* Défi de la semaine 11 : le style du tableau, fourni tout écrit.
+   Lisez-le, ne l'écrivez pas : copiez tout ce fichier à la fin de votre style.css,
+   au palier 2, après vos règles du classement.
+   border-collapse: collapse colle les bordures des cases voisines :
+   un seul filet entre deux lignes, au lieu de deux.
+   MDN : https://developer.mozilla.org/fr/docs/Web/CSS/Reference/Properties/border-collapse */
+
+/* Le tableau : dense, sur fond clair, des filets sous les lignes (fourni) */
+.tableau {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--couleur-blanc);
+}
+
+.tableau caption {
+  padding-bottom: 0.75rem;
+  text-align: left;
+  color: var(--couleur-gris);
+}
+
+.tableau th,
+.tableau td {
+  padding: 0.5rem 0.25rem;
+  border-bottom: 1px solid var(--couleur-filet);
+  text-align: left;
+}
+
+/* Les en-têtes des colonnes : une bande bleu nuit */
+.tableau thead th {
+  background: var(--couleur-nuit);
+  color: var(--couleur-texte);
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  text-align: center;
+}
+
+.tableau .col-club {
+  text-align: left;
+}
+
+/* Le nom des clubs : un peu plus petit sur un téléphone */
+.tableau tbody th {
+  font-size: 0.9375rem;
+  line-height: 1.25;
+}
+
+/* Les chiffres : la police étroite, centrés */
+.tableau td {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  font-size: 1.25rem;
+  text-align: center;
+}
+
+/* Le rang, discret */
+.tableau .rang {
+  color: var(--couleur-gris);
+}
+
+/* Les points : énormes, dans une colonne jaune citron */
+.tableau .points {
+  background: var(--couleur-citron);
+  color: var(--couleur-nuit);
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+/* Dès 48rem : un peu plus d'air dans les cases */
+@media (min-width: 48rem) {
+  .tableau th,
+  .tableau td {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .tableau tbody th {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,74 @@
+<!-- Défi de la semaine 11 : le tableau du classement, fourni tout écrit.
+     Lisez-le, ne l'écrivez pas : copiez tout ce qui suit ce commentaire dans index.html,
+     dans le div de classe classement, avant le panneau du terrain (aside).
+     Pourquoi table, caption et scope : un lecteur d'écran annonce la légende, puis,
+     pour chaque case, le club (scope="row") et la colonne (scope="col"). -->
+<!-- Le tableau : des données à deux entrées (le club, la colonne) -->
+<table class="tableau">
+  <!-- caption : la légende, lue en premier par un lecteur d'écran -->
+  <caption>Après la 7e journée : 2 points par victoire, 1 point par défaite.</caption>
+  <!-- thead : la ligne des en-têtes de colonnes -->
+  <thead>
+    <tr>
+      <!-- th scope="col" : cet en-tête vaut pour toute sa colonne -->
+      <th scope="col">Rang</th>
+      <th scope="col" class="col-club">Club</th>
+      <th scope="col">Joués</th>
+      <th scope="col">Gagnés</th>
+      <th scope="col">Perdus</th>
+      <th scope="col">Points</th>
+    </tr>
+  </thead>
+  <!-- tbody : une ligne par club ; data-equipe sert au palier 2 (suivre une équipe) -->
+  <tbody>
+    <tr data-equipe="martinets">
+      <td class="rang">1</td>
+      <!-- th scope="row" : le club est l'en-tête de sa ligne -->
+      <th scope="row">Les Martinets</th>
+      <td>7</td>
+      <td>6</td>
+      <td>1</td>
+      <td class="points">13</td>
+    </tr>
+    <tr data-equipe="lucioles">
+      <td class="rang">2</td>
+      <th scope="row">Les Lucioles</th>
+      <td>7</td>
+      <td>5</td>
+      <td>2</td>
+      <td class="points">12</td>
+    </tr>
+    <tr data-equipe="grues">
+      <td class="rang">3</td>
+      <th scope="row">Les Grues</th>
+      <td>7</td>
+      <td>4</td>
+      <td>3</td>
+      <td class="points">11</td>
+    </tr>
+    <tr data-equipe="ricochets">
+      <td class="rang">4</td>
+      <th scope="row">Les Ricochets</th>
+      <td>7</td>
+      <td>3</td>
+      <td>4</td>
+      <td class="points">10</td>
+    </tr>
+    <tr data-equipe="cigales">
+      <td class="rang">5</td>
+      <th scope="row">Les Cigales</th>
+      <td>7</td>
+      <td>2</td>
+      <td>5</td>
+      <td class="points">9</td>
+    </tr>
+    <tr data-equipe="hiboux">
+      <td class="rang">6</td>
+      <th scope="row">Les Hiboux</th>
+      <td>7</td>
+      <td>1</td>
+      <td>6</td>
+      <td class="points">8</td>
+    </tr>
+  </tbody>
+</table>
