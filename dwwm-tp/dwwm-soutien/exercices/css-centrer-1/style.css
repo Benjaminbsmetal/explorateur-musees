@@ -1,0 +1,20 @@
+:root {
+  --couleur-fond: #eef4fc;
+  --couleur-texte: #1c1e21;
+  --couleur-bord: #1f5fbf;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--couleur-texte);
+  background: var(--couleur-fond);
+}
+
+.carte {
+  max-width: 22rem;
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 2px solid var(--couleur-bord);
+  border-radius: 12px;
+}

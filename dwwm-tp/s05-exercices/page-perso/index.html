@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Squelette HTML</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <!-- TODO: en-tête avec navigation, contenu principal (présentation, compétences,
+         projets, contact), pied de page -->
+    <header>
+      <nav>
+    <a href="">Présentation</a>
+    <a href="">Mes competences</a>
+    <a href="">Mes projets</a>
+    <a href="">Contact</a>
+  </nav>
+    </header>
+
+  
+  <main>
+
+    <h1>Le squelette de la page par Benjamin</h1>
+    <img src="./img/squelette.jpg" alt="squelette">
+
+    <section class="carte">
+      <h2 class="important">Présentation</h2>
+      <p id="toto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis corrupti velit, qui aperiam exercitationem beatae suscipit illum molestiae numquam, nulla recusandae, et quisquam ipsam quaerat fuga. Vero quae doloremque voluptates.</p>
+    </section>
+
+    <section class="carte">
+      <h2>Compétences</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Javascript</li>
+        <li>le canard</li>
+      </ul>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero sequi at optio totam molestias? Expedita fugiat ea nemo, totam magnam pariatur reiciendis facilis quis aut hic quisquam ut quae omnis.</p>
+    </section>
+
+    <section class="carte">
+      <h2>Projets</h2>
+      <ol>
+        <li>projet 1</li>
+        <li>projet 2</li>
+        <li>projet 3</li>
+      </ol>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur ullam nihil ipsam nisi. Itaque excepturi numquam necessitatibus, quisquam, ullam, sed tempore porro ipsum commodi eveniet quasi nisi doloremque totam quia!</p>
+    </section>
+
+    <section class="carte">
+      <h2>Contact</h2>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatum eligendi laudantium, quod reiciendis deserunt debitis dignissimos adipisci quasi inventore impedit sunt quisquam, voluptate corporis molestias eos, harum aspernatur. Architecto, iste?
+    </section>
+
+    <h2>Contact</h2>
+<form class="carte">
+      <fieldset>
+        <legend>Formulaire de concact</legend>
+<label for="Nom">Votre Nom</label>
+<input type="text" required id="Nom" name="Nom" placeholder="votre nom">
+
+<label for="email">Votre adresse email</label>
+<input type="email" required id="email" autocomplete="email" placeholder="exemple@email.com">
+
+<label for="message">Votre message</label>
+<textarea required id="message" name="message" placeholder="Votre message"></textarea>
+
+<button type="submit">Envoyer</button>
+</fieldset>
+    </form>
+
+  </main>
+
+  <footer></footer>
+
+  </body>
+
+</html>

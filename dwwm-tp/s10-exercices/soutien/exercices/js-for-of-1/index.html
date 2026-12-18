@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Une visite à noter</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+      <h1>Une visite à noter</h1>
+      <form id="formulaire" novalidate>
+        <p><label for="musee">Musée</label><br><input id="musee" name="musee"></p>
+        <p><label for="ville">Ville</label><br><input id="ville" name="ville"></p>
+        <p><label for="annee">Année de la visite</label><br><input id="annee" name="annee"></p>
+        <p><button type="submit">Enregistrer</button></p>
+      </form>
+      <p id="message" class="message" aria-live="polite"></p>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+// Project #1 — the logic: it computes, it never touches the page (no document here).
+// Tested by projet-1.test.js (node --test projet-1.test.js).
+// A museum is an object of the data set: { Identifiant, Nom_officiel, Ville, Departement, … }.
+
+// US-1 — museumLabel(museum) renvoie « nom - ville » : 'musée de Dinan - Dinan'.
+// Le tiret est le signe moins du clavier (-), entouré de deux espaces.
+export function museumLabel({ Nom_officiel: name, Ville: city }) {
+  // Le nom, tiret, la ville
+  return `${name} - ${city}`;
+  
+}
+
+// US-2 — searchMuseums(museums, query) renvoie un NOUVEAU tableau : les musées dont le nom
+// OU la ville contient query, sans tenir compte des majuscules ni des espaces autour.
+// Une recherche vide ('' ou '   ') renvoie une copie de tous les musées.
+export function searchMuseums(museums, query) {
+  const clearQuery = query.trim().toLowerCase();
+
+  if (clearQuery === "") {
+    return [...museums];
+  }
+
+  return museums.filter(
+    ({ Nom_officiel: name, Ville: city }) =>
+      name.toLowerCase().includes(clearQuery) ||
+      city.toLowerCase().includes(clearQuery),
+  );
+}
+
+// US-3 — findMuseum(museums, id) renvoie le musée dont l'Identifiant vaut id, ou undefined.
+export function findMuseum(museums, id) {
+  return museums.find((museum) => museum.Identifiant === id);
+}
+
+
+
+// Palier 3 — countByDepartment(museums) renvoie un objet : le nombre de musées par département.
+// Exemple : { 'Finistère': 13, 'Morbihan': 10, … }. Un tableau vide donne {}.
+
+export function toggleFavorite(favorites, id) {
+  if (favorites.includes(id)) {
+    return favorites.filter((favorite) => favorite !== id);
+  }
+
+  return [...favorites, id];
+}
+
+export function favoritesLabel(count) {
+  if (count === 0) {
+    return 'Aucun favori';
+  }
+
+  return count === 1 ? '1 favori' : `${count} favoris`;
+}
+
+export function sortByName(museums, direction) {
+  return [...museums].sort((first, second) =>
+    direction === 'desc'
+      ? second.Nom_officiel.localeCompare(first.Nom_officiel, 'fr')
+      : first.Nom_officiel.localeCompare(second.Nom_officiel, 'fr'),
+  );
+}

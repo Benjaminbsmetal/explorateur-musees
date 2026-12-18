@@ -1,0 +1,53 @@
+/*une règle : un selecteur (qui?), puis des déclaration de propriete : valeur; (quoi?)*/
+/*Les variables de :root sont lues partout*/
+
+:root{
+    --couleur-titre: #1f2a37;
+    --couleur-accent: #b3401e;
+    --couleur-surface: #f4efe4;
+}
+
+/*Selecteur de balise*/
+/*Balise : vise tous les p de la page*/
+
+p{
+    font-size: 1.25rem;
+}
+
+/*Selecteur de classe*/
+/*Classe: un point puis un nom, vise tous les éléments qui portent cette classe*/
+.important{
+    font-weight: bold;
+}
+
+/*Selecteur de l'ID*/
+/*ID : un dièse, puis un nom, vise un seul élément*/
+#a-propos{
+    background-color: var(--couleur-surface);
+}
+/*Le paragraphe sur fond beige*/
+
+/*Le descendant*/
+/*Descendant : un espace. les a situés dans nav et eux seulement*/
+nav a{
+    text-decoration: none;
+}
+
+/*Le groupe*/
+/*Groupe : une virgule. La même règle pour les deux*/
+h1, button{
+    columns: var(--couleur-titre);
+    background-color: var(--couleur-surface);
+}
+
+/*Les états , qui dépendent de ce que fait le visiteur*/
+/*Pseudo-class : le lien pendant que la souris le survole*/
+a:hover{
+    color: var(--couleur-accent);
+}
+/*On voit le changement de couleur en survolant les liens*/
+
+/*L'élément atteind au clavier avec la touche tab*/
+:focus-visible{
+    outline: 0.2rem solid var(--couleur-accent);
+}

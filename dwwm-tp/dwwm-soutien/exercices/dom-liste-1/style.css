@@ -1,0 +1,56 @@
+/* Provided: you do not need to change this file. */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1f2933;
+  background: #f5f3ee;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+h1 {
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.compteur {
+  font-weight: 600;
+}
+
+.boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+button {
+  font: inherit;
+  padding: 0.5rem 1rem;
+  border: 2px solid #1f4e5f;
+  border-radius: 0.5rem;
+  background: #ffffff;
+  color: #1f4e5f;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 3px solid #d97706;
+  outline-offset: 2px;
+}
+
+.liste {
+  padding: 0;
+  list-style: none;
+}
+
+.liste li {
+  margin-bottom: 0.5rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  background: #ffffff;
+}

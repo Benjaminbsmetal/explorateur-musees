@@ -1,0 +1,123 @@
+/* « Interface propre » — la version AVANT. Ne touchez pas à index.html : tout se passe ici.
+   Commencez par une capture de la page (375 px et grand écran) : c'est votre « avant ».
+
+
+   Réécrivez cette feuille de style avec les cinq règles d'une interface propre :
+   1. Palette limitée : dans :root, trois couleurs au moins : --couleur-texte, --couleur-fond,
+      --couleur-accent. Hors de :root, aucune couleur écrite à la main : seulement var(--couleur-…).
+   2. Échelle d'espacements : dans :root, --espace-1 à --espace-5 (par exemple 0.25rem, 0.5rem,
+      1rem, 1.5rem, 2.5rem). Chaque margin, padding et gap utilise var(--espace-…), 0 ou auto.
+   3. Typographie : dans :root, --texte-petit, --texte-normal, --texte-titre (en rem), et d'autres
+      si besoin. Chaque font-size utilise var(--texte-…). Sur le body : line-height entre 1.4 et 1.8.
+   4. Hiérarchie : le h1 est le plus grand texte ; un seul élément a l'accent en fond (le bouton).
+   5. Alignement : une colonne, max-width entre 45ch et 75ch, centrée ; le texte courant aligné à
+      gauche : pas de text-align: center sur body, main, p, les titres (h1 à h6), section, article
+      et li. Dans un bouton, text-align: center est permis.
+   Puis : node --test interface-propre.test.js, et une capture « après ». */
+*, 
+*::before, 
+*::after {
+  box-sizing: border-box;
+}
+ 
+:root {
+  /1.Palette limitee a trois couleurs +  une discrete/
+  --couleur-texte : #1f2a37;
+  --couleur-fond : #fbfaf7;
+  --couleur-accent :#0b6e4f;
+  --couleur-discrete : #d9d4c7;
+
+
+  /2. Échelle d'espacements/
+  --espace-1 : 0.25rem;
+  --espace-2 : 0.5rem;
+  --espace-3 : 1rem;
+  --espace-4 : 1.5rem;
+  --espace-5 : 2.5rem;
+
+
+  /3. Echelle typographique/
+  --texte-petit:0.875rem;
+  --texte-normal:1rem;
+  --texte-grand:1.25rem;
+  --texte-titre:2rem;
+}
+
+
+body {
+  max-width: 65ch;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: var(--texte-normal);
+  line-height: 1.6;
+  color: var(--couleur-texte);
+  background: var(--couleur-fond);
+  margin: 0 auto;
+  padding: var(--espace-5) var(--espace-3);
+}
+
+
+h1 {
+  font-size: var(--texte-titre);
+  margin: 0 0 var(--espace-3);
+  line-height: 1.2;
+}
+
+
+h2 {
+  font-size: var(--texte-grand);
+  margin: var(--espace-5) 0 var(--espace-3);
+}
+
+
+h3 {
+  font-size: var(--texte-normal);
+  margin: 0 0 var(--espace-2);
+}
+
+
+.chapo {
+  font-size: var(--texte-grand);
+  margin: 0 0 var(--espace-4);
+}
+
+
+.bouton {
+  display: inline-block;
+  padding: var(--espace-2) var(--espace-4);
+  font-weight: bold;
+  background: var(--couleur-accent);
+  color: var(--couleur-fond);
+  text-decoration: none;
+}
+
+
+.cartes {
+  display: grid;
+  gap: var(--espace-3);
+}
+
+
+.carte {
+  padding: var(--espace-3);
+  border: 1px solid var(--couleur-discrete);
+}
+
+
+.carte p{
+  margin: 0;
+}
+
+
+.infos {
+  font-size: var(--texte-petit);
+  font-weight: bold;
+  margin-top: var(--espace-2);
+}
+
+
+footer {
+  margin-top: var(--espace-5);
+  padding: var(--espace-3);
+  border-top: 1px solid var(--couleur-discrete) ;
+  font-size: var(--texte-petit);
+}

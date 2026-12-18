@@ -1,0 +1,63 @@
+/* Page personnelle — styles.
+   Mardi : typographie, couleurs, espacements (« CSS from scratch »).
+   Jeudi : mise en page mobile first avec Flexbox ou Grid (« Layout Lab »). */
+
+*, 
+*::before, 
+*::after {
+  box-sizing: border-box;
+}
+ 
+:root {
+  --couleur-texte: #1f2a5a;
+  --couleur-fond: #f4f1ea;
+  --espace-1: 0.5rem;
+  --espace-2: 1rem;
+  --espace-3: 2rem;
+}
+
+img{
+   display: block;
+   margin: auto;
+   width: 10rem;
+   height:15rem;
+}
+
+nav{
+   font-size: 1.5rem;
+   text-align: center;
+   var(--couleur-texte: #1f2a5a);
+   }
+
+      
+   
+
+body {
+   color: var(--couleur-texte);
+   background: var(--couleur-fond); }
+
+h1{
+   text-align: center;
+   font-size: 2 rem;
+}
+
+
+footer {
+padding: var(--espace-2);
+margin: var(--espace-1);
+}
+
+.carte {
+  padding: var(--espace-3);
+  border: 2px solid var(--couleur-texte);
+}
+
+/* un point est une classe 
+.important{
+   color: pink;
+}
+/* un # est un id et prioritaire à la classe
+#toto{
+   color: red;
+}  */
+

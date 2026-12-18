@@ -1,0 +1,19 @@
+[submodule "explorateur-mus-es"]
+	path = explorateur-mus-es
+	url = git@github.com:nagas-monk/explorateur-mus-es.git
+[submodule "page-perso"]
+	path = page-perso
+	url = git@github.com:Benjaminbsmetal/page-perso.git
+[submodule "frontend mentor"]
+	path = frontend mentor
+	url = https://github.com/Benjaminbsmetal/frontend-mentor.git
+[submodule "explorateur-musees/explorateur-mus-es"]
+        path = explorateur-musees/explorateur-mus-es
+        url = https://github.com/nagas-monk/explorateur-mus-es.git
+
+[submodule "explorateur-musees/explorateur-mus-es-new"]
+        path = explorateur-musees/explorateur-mus-es-new
+        url = https://github.com/nagas-monk/explorateur-mus-es.git
+[submodule "s08-exercices/dwwm-soutien"]
+        path = s08-exercices/dwwm-soutien
+        url = https://github.com/dwwm2627/dwwm-soutien.git

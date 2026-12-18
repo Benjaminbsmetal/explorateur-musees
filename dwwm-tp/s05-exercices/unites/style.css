@@ -1,0 +1,48 @@
+:root{
+    --couleur-fond-repere: #faac04;
+    --couleur-barre: #3df733;
+}
+
+/*Etape 1 : px et rem*/
+/*1rem = la taille du text de la racine, 16px*/
+.fixe{
+    font-size: 16px; /*Taille fixe, elle ignore le réglage visiteur*/
+}
+
+.suit{
+    font-size: 1rem; /*relatif à la racine : il suit le réglage du visiteur*/
+}
+
+/*Etape 2 : % et ch*/
+.parent{
+    width: 20rem;
+    background-color: var(--couleur-fond-repere);/*Montre le parent*/
+}
+
+.barre{
+    width: 50%; /*La moitié de la largeur du parent : 160 px*/
+    background-color: var(--couleur-barre);
+}
+
+.lecture{
+    max-width: 40ch;/*ch = la largeur du chiffre 0 : pratique pour limiter une ligne*/
+}
+
+/*Etape 3 : vw*/
+.ecran{
+    width: 30vw; /* 1vw = 1% de la fenetre quelque soit le parent*/
+    background-color: var(--couleur-fond-repere);
+}
+
+/*Etape 4 : le piège des em*/
+.agrandi{
+    font-size: 1.2em; /*em = la taille du texte parent : l'effet se multiplie à chaaque fois*/
+}
+
+/*A RETENIR /
+ REM POUR L TEXTE ET LES ESPACES? IL SUIT LE CHOIX DE VISITEUR;
+ PX POUR UN TRAIT FIN
+ % SUIT LE PARENT;
+ VW SUIT LA FENETRE.
+ CH LIMITE UNE LIGNE DE TEXTE.
+ EM SE MULTIPLIS QUAND ON EMBOITE? PREFERER TOUJOURS REM*/

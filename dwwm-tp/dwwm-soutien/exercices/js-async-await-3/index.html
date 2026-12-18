@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiche d'un musée</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="carte">
+    <h1>Fiche d'un musée</h1>
+    <label for="identifiant">Identifiant du musée (M01, M02 ou M03)</label>
+    <div class="ligne">
+      <input id="identifiant" type="text" value="M01">
+      <button id="afficher" type="button">Afficher</button>
+    </div>
+    <section class="resultat" aria-live="polite">
+      <h2 id="titre"></h2>
+      <p id="texte"></p>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

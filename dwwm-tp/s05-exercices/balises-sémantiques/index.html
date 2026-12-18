@@ -1,0 +1,44 @@
+<!--Démonstration 2 : étape 2-->
+<!--Les balises sémantiques-->
+<!--Cours de lunsi s05, 'aside' n'était dans le cours-->
+<!--Objectif : donner un role à chaque zone et le vérifier dans l'arbre d'accessibilité-->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header class="haut"> <!--Entête de la page-->
+        <h1>La gazette du quartier</h1> <!--Le seul élément qui a un sens ic : un titre-->
+        <nav> <!--Un groupe de liens de navigation. role : navigation-->
+             <a href="#actus">Actualités</a> <!--Un lien vers l' ID' actu-->
+            <a href="#info">Infos Pratiques</a> <!--Un lien vers l' ID' info-->
+        </nav><!--Fin du menu-->
+    </header><!--Fin de l'entête-->
+
+    <main> <!--Rien n'indique le contenu principal-->
+        <section id="actus"><!--Une partie sur un sujet avec son titre-->
+            <h2>Actualités</h2> <!--Titre de la partie-->
+            <article> <!--Titre de la partie, on ne saute pas de niveau après h1-->
+                <h3>Le marché change de place</h3>
+                <p>Dès samedi, il se tient sur la place de la gare
+                </p><!--Le texte de l'article-->
+            <article><!--Fin de l'article-->
+                <article>
+                    <h3>Cyberattaque</h3>
+                    <p>Le crédit mutuel a subit une cyberattaque</p>
+                </article>
+        <section>
+
+        <aside id="infos"> <!--Une information à coté du sujet : complémentaire-->
+            <h2>Infos pratiques</h2>
+            <p>La mairie ouvre de 9H00 à 17H00</p>
+        <aside><!--Fin de l'encadré-->
+    <main><!--Fin du contenu principal-->
+    <footer><!--pied de la page. Role ctent info-->
+        <p>Gazette fictive écrite pour la formation</p>
+    <footer><!--Fin du pied de page-->
+</body>
+</html>

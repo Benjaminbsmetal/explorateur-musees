@@ -1,0 +1,10 @@
+/*Démonstration 5 : une seule règle pour voir si le fichier est bien relié*/
+/*:root vise la racine: les variables y sont lisibles de partout*/
+:root{
+    --couleur-accent : #b3401e;
+}
+
+h1{
+    color: var(--couleur-accent);
+    
+}

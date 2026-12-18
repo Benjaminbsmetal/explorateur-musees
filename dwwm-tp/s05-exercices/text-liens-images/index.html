@@ -1,0 +1,40 @@
+<!--Démonstration 3 : TEXTE, LIENS, IMAGES-->
+<!--Cours de lundi de s05-->
+<!--Objectif : Titre dans l'ordre, trois sortes de liens, une image et son ALT-->
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliotheque des tilleuls</title>
+</head>
+<body>
+    <!--Etape 1 : Des titres sans sauter de niveau-->
+    <main>
+        <h1>Bibliothèque des tilleuls</h1> <!--Le sujet principal de la page, un seul h1 par page-->
+        <h2>Services</h2> <!--Une partie niveau 2 en terme de hierarchie et juste après le h1-->
+
+        <!--Etape 2 : les listes-->
+        <ul><!--liste non ordonnée : les éléments de la liste n'ont pas de rang-->
+            <li>Pret de livres</li><!--Un élément de la liste-->
+            <li>Salle de lecture</li>
+        </ul><!--Fin de la liste-->
+        <h2>S'inscrire</h2>
+        <ol><!--Liste ordonée, l'ordre compte-->
+            <li>Venez avec une pièce d'identité</li><!--numéroté 1 par le navigateur-->
+            <li>Remplissez la fiche</li>
+        </ol>
+
+        <!--Etape 3 : les 3 sortes de liens-->
+        <p><a href="page/horaires.html">Voir les horaires</a></p> <!--Relatif : à partir du dossier de ce fichier-->
+        <p><a href="https://developer.mozilla.org/fr/">Documentation MDN</a></p><!--adresse complète du site-->
+        <p><a href="#contact">Nous contacter</a></p><!--Vers un ID de cette même page-->
+
+        <!--Etape 4 : L'image et la cible du lien #contact-->
+        <img src="img/livre.svg" alt="livre ouvert" width="240" height="160"> <!--Le chemin part de ce fichier; width et height réserve la place-->
+        <h2 id="contact">Contact</h2> <!--La cible du lien ID unique dans la page-->
+        <p>Sur place, du mardi au samedi</p>
+    </main>
+</body>
+</html>

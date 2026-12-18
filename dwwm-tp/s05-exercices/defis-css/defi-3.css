@@ -1,0 +1,40 @@
+*, 
+*::before, 
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+ 
+:root {
+  --couleur-blanc: #f4f1ea;
+  --couleur-rouge: red;
+  --couleur-bleu: blue;
+}
+
+body {
+    margin: 0;
+    width: 400px;
+    height: 300px;
+}
+
+section{
+display: flex;
+justify-content: space-around;
+width: 100%;
+height: 300px;
+}
+
+.bleu{
+  background-color: var(--couleur-bleu);
+ flex: 1;
+}
+.blanc{
+  background-color: var(--couleur-blanc);
+  flex: 1;
+}
+
+.rouge{
+  background-color: var(--couleur-rouge);
+  flex: 1;
+}

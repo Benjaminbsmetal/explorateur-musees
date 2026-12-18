@@ -1,0 +1,4 @@
+// version node.js >20.19.0 / 22.13.0 / >24
+//commande config guidée : npm init@eslint/config@latest
+// auto-install-peers=true node-linker=hoisted
+//  plugins ou configurations partageables devront tout de meme être installés localement

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Palier 1 : entraînement — Les villes visitées</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <main>
+      <h1>Les villes que vous avez visitées</h1>
+      <form id="ajout" novalidate>
+        <label for="ville">Une ville</label>
+        <input id="ville" name="ville" type="text">
+        <button type="submit">Ajouter</button>
+      </form>
+      <!-- Étape 3 : ajoutez ici le paragraphe d'id derniere, avec la classe discret. -->
+       <p id="derniere" class="discret"></p>
+      <ul id="liste"></ul>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

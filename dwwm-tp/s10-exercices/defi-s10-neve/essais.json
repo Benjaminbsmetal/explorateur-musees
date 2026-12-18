@@ -1,0 +1,42 @@
+[
+  {
+    "id": "combe-noire",
+    "title": "Refuge de la Combe Noire",
+    "place": "Massif du Grand Varnet, 2 180 m",
+    "start": "2026-12-12",
+    "end": "2027-01-10",
+    "image": "images/crete.webp"
+  },
+  {
+    "id": "lac-gele",
+    "title": "Bivouac du Lac Gelé",
+    "place": "Plateau de Vallanche, 1 940 m",
+    "start": "2027-01-09",
+    "end": "2027-02-14",
+    "image": "images/aube.webp"
+  },
+  {
+    "id": "col-des-sources",
+    "title": "Chalet du Col des Sources",
+    "place": "Haute vallée de l'Orbe Blanche, 1 720 m",
+    "start": "2026-12-19",
+    "end": "2027-01-24",
+    "image": "images/nuit.webp"
+  },
+  {
+    "id": "pierre-plate",
+    "title": "Cabane de Pierre Plate",
+    "place": "Crêtes du Mont Sauret, 2 040 m",
+    "start": "2027-02-06",
+    "end": "2027-03-14",
+    "image": "images/hero.webp"
+  },
+  {
+    "id": "les-arolles",
+    "title": "Refuge des Arolles",
+    "place": "Massif du Grand Varnet, 2 310 m",
+    "start": "2027-01-23",
+    "end": "2027-03-07",
+    "image": "images/sac.webp"
+  }
+]

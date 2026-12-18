@@ -1,0 +1,20 @@
+:root{
+    --couleur-fond: #252a57;
+    --couleur-milieu: white;
+
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--couleur-fond);
+}
+
+.carre {
+    width: 200px;
+    height: 200px;
+    background-color: #F4F1E9;
+}

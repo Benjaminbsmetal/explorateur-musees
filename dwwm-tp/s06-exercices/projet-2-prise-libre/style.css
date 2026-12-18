@@ -1,0 +1,168 @@
+/* 1. La base : initialisation minimale */
+/* On ne change que ce qui gêne vraiment */
+*, *::before, *::after {
+/* width comprend padding et bordure, partout */
+box-sizing: border-box;
+}
+
+/* ----------------------------1. initialisation du css--------------------------- */
+body {
+/* Retire les 8 px : c'est nous qui décidons */
+margin: 0;
+/* Un interligne confortable, hérité partout */
+line-height: 1.5;
+/* La police du système, héritée par le texte */
+font-family: system-ui, -apple-system,
+BlinkMacSystemFont, "Segoe UI", Roboto,
+Oxygen, Ubuntu, Cantarell, "Open Sans",
+"Helvetica Neue", sans-serif;
+}
+img {
+/* Plus sur la ligne de texte : le vide disparaît */
+display: block;
+/* Jamais plus large que son parent */
+max-width: 100%;
+}
+/* Champs et boutons n'héritent pas de la police */
+input, button {
+/* Même police et même taille que le parent */
+font: inherit;
+}
+/* 2. Les variables */
+/* :root = toute la page ; on change ici, partout */
+:root {
+--couleur-texte: #1f2a37;
+--couleur-fond: #fbfaf7;
+--couleur-accent: #3f2d86;
+--couleur-discrete: #d9d4c7;
+
+--espace-1: 0.25rem;
+--espace-2: 0.5rem;
+--espace-3: 1rem;
+--espace-4: 1.5rem;
+--espace-5: 2rem;
+
+--petit-texte: 0.875rem;
+--texte-normal: 1rem;
+--texte-grand: 1.25rem;
+--texte-titre: 2rem;
+}
+/* 3. Les éléments */
+/* -----------------------3. body------------------------------------- */
+body {
+/* var() lit la valeur d'une variable */
+color: var(--couleur-texte);
+background-color: var(--couleur-fond);
+max-width: 65ch;
+margin: 0 auto;
+padding: var(--espace-3);
+}
+
+img{
+    height: auto;
+}
+
+/* -------------------------5. Titre---------------------------------- */
+h1{
+    margin: 0 0 var(--espace-3);
+    font-size: var(--texte-titre);
+    line-height: 1.2;
+}
+
+h2{
+    margin: 0 0 var(--espace-3);
+    font-size: var(--texte-grand);
+}
+h3{
+    margin: 0 0 var(--espace-2);
+    font-size: var(--texte-normal);
+}
+
+/* -------------------------LES COMPOSANTS------------------------- */
+/* -------------------------6. lES LIENS--------------------------- */
+a {
+color: var(--couleur-texte);
+}
+
+nav a{
+    display: inline-block;
+    margin-right: var(--espace-3);
+}
+
+a:focus-visible{
+    outline: 3px solid var(--couleur-texte);
+    outline-offset: 2px;
+}
+
+.lien-secondaire{
+    display: inline-block;
+    padding: var(--espace-2) var(--espace-3);
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid var(--couleur-texte);
+}
+
+/* -------------------------lES BOITES--------------------------- */
+header{
+    margin-bottom: var(--espace-5);
+}
+
+.logo{
+    font-size: var(--texte-grand);
+    font-weight: bold;
+}
+
+.accroche img{
+    margin-top: var(--espace-3);
+}
+
+section{
+    margin-bottom: var(--espace-5);
+}
+
+.carte{
+    margin-bottom: var(--espace-3);
+    padding: var(--espace-3);
+    border: 1px solid var(--couleur-discrete);
+}
+
+.carte-vedette{
+    border: 2px solid var(--couleur-texte);
+}
+
+.prix{
+    margin: 0 0 var(--espace-2);
+    font-size: var(--texte-grand);
+    font-weight: bold;
+}
+
+label{
+    display: block;
+    margin-bottom: var(--espace-1);
+    font-weight: bold;
+}
+
+input, select{
+    width: 100%;
+    margin-bottom: var(--espace-3);
+    font: inherit;
+    border: 1px solid var(--couleur-texte);
+}
+
+.bouton{
+    padding: var(--espace-2) var(--espace-4);
+    font-weight: bold;
+    color: var(--couleur-fond);
+    background-color: var(--couleur-accent);
+}
+
+.note-formulaire{
+    font-size: var(--petit-texte);
+}
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible{
+    outline: 3px solid var(--couleur-texte);
+    outline-offset: 2px;
+}

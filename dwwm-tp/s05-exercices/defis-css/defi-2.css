@@ -1,0 +1,36 @@
+*, 
+*::before, 
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+ 
+:root {
+  --couleur-fond: #f4f1ea;
+  --couleur-rond: rgb(185, 17, 17);
+  --couleur-rectangle: rgb(8, 8, 93);
+  --espace-1: 10rem;
+}
+
+body{
+    background-color: var(--couleur-fond);
+    height: 400px;
+    width: 300px;
+}
+.rond {
+    width: 7rem;
+    height: 7rem;
+    background-color: var(--couleur-rond);
+    border-radius: 50%;
+    margin-left: 10%;
+    margin-top: 10%;
+}
+
+.rectangle {
+    width: 200px;
+    height: 40px;
+    background-color: var(--couleur-rectangle);
+    margin-top: 4rem;
+    margin-left: 5rem;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "s03-ecf",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

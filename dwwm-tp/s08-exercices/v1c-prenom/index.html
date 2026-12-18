@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Palier 1 : entraînement — Signer le livre d’or</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <main>
+      <h1>Le livre d'or du musée</h1>
+      <form id="livre" novalidate>
+        <!-- Étape 3 : ajoutez ici le label et le champ d'id prenom. -->
+         <label for="prenom">Votre prénom</label>
+//        <input id="prenom" name="prenom" type="text" aria-describedby="erreur">
+        <button type="submit">Signer</button>
+        <p id="erreur" class="erreur"></p>
+      </form>
+      <p id="merci" class="merci"></p>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

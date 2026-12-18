@@ -1,0 +1,48 @@
+<!--Démonstration 4 : Les formulaires-->
+<!--Cours de lundi semaine s05-->
+<!--Objectif : Relier chaque label à son champ, choisir le bon type, exiger un champ, envoyer-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelier de poterie : inscroption</title>
+</head>
+<body>
+    <main>
+        <h1>S'inscrire à l'atelier</h1>
+
+        <form> <!--Regroupe les champs à envoyer ensemble-->
+        <p> <!--Un paragraphe par champ pour les mettre l'un sous l'autre-->
+        <label for="nom">Votre nom</label> <!-- for= vaut l'ID du champ, c'est celui qui les relie-->
+        <input type="text" name="nom" id="nom" required> <!--ID pour le relier avec le label, name pour l'envoie, required pour obligatoir-->
+        </p>
+
+        <p> <!--Le champ adresse mail-->
+        <label for="courriel">Votre email</label>
+        <input type='email' name="courriel" id="courriel" required>
+        </p>
+
+        <p> <!--Le champ ville-->
+        <label for="ville">Votre ville</label>
+        <input type='ville' name=ville id="ville">
+        </p>
+
+        <p> <!--Le champ message-->
+        <label for="message">Nombre de places</label>
+        <input type='number' name="places" id="places" min="1" max="4">
+        </p>
+
+<p> <!--Le nombre de places-->
+        <label for="places">Remarque</label>
+        <textarea name="message" id="message" rows="3"></textarea><!--textarea : plusieurs lignes de texte-->
+        </p>
+
+        <!--Le boutton-->
+        <button type="submit">S'inscrire</button> <!--Submit : ce boutton envoie le message-->
+        </form>
+    </main>
+    
+</body>
+</html>

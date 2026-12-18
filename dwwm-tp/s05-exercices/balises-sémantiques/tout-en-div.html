@@ -1,0 +1,45 @@
+<!--Démonstration 2 : étape 1-->
+<!--La même page tout en div-->
+<!--Cette page sert de comparaison avec index.html-->
+<!--Rien ici ne dit le role des zones : les classes ou les ID sont invisibles pour les lecteurs d'écran-->
+
+<!DOCTYPE html> <!--Mode standart-->
+<html lang="en"> <!--Page en français-->
+<head><!--Information sur la page-->
+    <meta charset="UTF-8"><!--Encodage-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--Largeur de l'écran-->
+    <title>La gazette du quartier</title><!--Titre de l'onglet-->
+</head>
+<body> <!--Contenu visible-->
+    <div class="haut"> <!--Une boite sans aucun sens : haut n'est lu que par le développeur-->
+
+        <h1>La gazette du quartier</h1> <!--Le seul élément qui a un sens ic : un titre-->
+        <div class="menu"> <!--Un attribut se met uniquement dans la balise ouvrante-->
+            <!--Encore une boite : rien n'annonce que c'est un menu-->
+
+            <a href="#actus">Actualités</a> <!--Un lien vers la partie actu-->
+            <a href="#info">Infos Pratiques</a> <!--Un lien vers la partie info-->
+
+        </div>
+    </div>
+
+    <div class="contenu"> <!--Rien n'indique le contenu principal-->
+        <div id="actus">
+            <h2>Actualités</h2> <!--Titre de la partie-->
+            <div class="article"> <!--Un texte autonome, sans le dire-->
+                <h3>Le marché change de place</h3>
+                <p>Dès samedi, il se tient sur la place de la gare
+                </p>
+            </div>
+        </div>
+        <div class="cote" id="infos">
+            <h2>Infos pratiques</h2>
+            <p>La mairie ouvre de 9H00 à 17H00</p>
+        </div>
+    </div>
+    <div class="bas">
+        <p>Gazette fictive écrite pour la formation</p>
+    </div>
+
+</body> <!--Fin du contenu visible-->
+</html> <!--Fin du document-->

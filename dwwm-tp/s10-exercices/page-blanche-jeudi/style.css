@@ -1,0 +1,23 @@
+/* Already written: you only write app.js. */
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  margin: 2rem;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+input,
+button {
+  font: inherit;
+  padding: 0.4rem 0.8rem;
+}
+
+#message {
+  font-weight: bold;
+}

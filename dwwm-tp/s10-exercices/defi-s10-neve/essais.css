@@ -1,0 +1,153 @@
+/* Défi de la semaine 10 - Névé : le style du panneau des essais.
+   Fourni tout écrit (palier 2) : vous n'écrivez rien ici, sauf au palier 3 (la vignette).
+   Il se sert des couleurs et des espaces de style.css : dans index.html, liez style.css d'abord, puis essais.css. */
+
+/* Le panneau : un grand cadre au bord fin */
+.essais {
+  display: grid;
+  gap: var(--espace-l);
+  margin-top: var(--espace-xl);
+  padding: var(--espace-l) var(--espace-m);
+  border: 1px solid var(--couleur-trait);
+  border-radius: var(--rayon);
+}
+
+.essais-intro .section-titre {
+  margin-bottom: var(--espace-m);
+}
+
+.essais-intro p {
+  margin: 0 0 var(--espace-l);
+  color: var(--couleur-doux);
+}
+
+/* L'étiquette au-dessus de la liste, en police à chasse fixe */
+.champ-label {
+  display: block;
+  margin-bottom: var(--espace-s);
+  font-family: "Geist Mono", monospace;
+  font-size: 0.9rem;
+}
+
+/* La liste des samedis : une pilule */
+.champ {
+  width: 100%;
+  max-width: 20rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--couleur-doux);
+  border-radius: 999px;
+  background-color: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font: inherit;
+  cursor: pointer;
+  transition: border-color 200ms ease;
+}
+
+/* Au survol : le bord s'éclaircit */
+.champ:hover {
+  border-color: var(--couleur-texte);
+}
+
+/* Au clavier : le même contour orange que les liens */
+.champ:focus-visible {
+  outline: 3px solid var(--couleur-accent);
+  outline-offset: 3px;
+}
+
+/* Palier 3 : pendant le chargement, la liste est désactivée */
+.champ:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+/* La phrase qui dit combien de refuges */
+.essais-message {
+  margin: 0 0 var(--espace-m);
+  color: var(--couleur-doux);
+}
+
+/* Aucun essai : la phrase dans un cadre en pointillés, à la place de la liste */
+.essais-message.est-vide {
+  padding: var(--espace-l) var(--espace-m);
+  border: 1px dashed var(--couleur-contour);
+  border-radius: calc(var(--rayon) - 0.25rem);
+  color: var(--couleur-texte);
+}
+
+/* Palier 3 : le chargement a échoué, un cadre orange */
+.essais-message.est-erreur {
+  padding: var(--espace-l) var(--espace-m);
+  border: 1px solid var(--couleur-accent);
+  border-radius: calc(var(--rayon) - 0.25rem);
+  color: var(--couleur-texte);
+}
+
+/* La liste des refuges, sans puces */
+.liste-essais {
+  display: grid;
+  gap: var(--espace-s);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Un refuge : la vignette à gauche, le texte à droite */
+.essai {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: var(--espace-m);
+  align-items: center;
+  padding: var(--espace-s);
+  border-radius: calc(var(--rayon) - 0.25rem);
+  background-color: var(--couleur-surface);
+}
+
+/* La vignette : un carré de 5rem, la photo coupée sans déformation (R6) */
+.essai-image {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 0.75rem;
+  object-fit: cover;
+}
+
+.essai-nom {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.25;
+}
+
+.essai-lieu,
+.essai-fin {
+  margin: 0;
+  color: var(--couleur-doux);
+  font-size: 0.95rem;
+}
+
+/* La date de fin : orange, en police à chasse fixe */
+.essai-fin {
+  color: var(--couleur-accent);
+  font-family: "Geist Mono", monospace;
+  font-size: 0.85rem;
+}
+
+/* Tablette : le texte à gauche, la liste à droite */
+@media (min-width: 48rem) {
+  .essais {
+    grid-template-columns: 1fr 1.4fr;
+    padding: var(--espace-xl) var(--espace-l);
+  }
+}
+
+/* Ordinateur : la liste un peu plus large */
+@media (min-width: 64rem) {
+  .essais {
+    grid-template-columns: 1fr 1.6fr;
+  }
+}
+
+/* Moins d'animation pour qui l'a demandé */
+@media (prefers-reduced-motion: reduce) {
+  .champ {
+    transition: none;
+  }
+}

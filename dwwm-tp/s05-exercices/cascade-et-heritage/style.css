@@ -1,0 +1,40 @@
+/*Les couleurs pour distinguer qui gagne*/
+
+:root{
+--couleur-id:#b3401e;
+--couleur-classe: #0b6e4f;
+--couleur-balise: #1d4e89;
+--couleur-derniere: #6aec91;
+--espace-boite: 2rem;
+}
+
+/*trois règles sur le même élément*/
+/*ID le plus précis des trois, prioritaire*/
+/*ID*/
+#message{
+    color: var(--couleur-id);
+}
+/*Classe*/
+.note{
+    color: var(--couleur-classe);
+}
+/*Balise p*/
+p{
+    color: var(--couleur-balise);
+}
+
+/*Deux règles aussiprécise l'une que l'autre*/
+.rappel{
+    color: var(--couleur-classe);
+}
+
+.rappel{
+    color: var(--couleur-derniere);
+}
+
+/*L'héritage. On ne vise que le parent et le règle sera appliquée à l'enfant*/
+/*Le parent*/
+.boite{
+    color: var(--couleur-derniere);
+    margin: var(--espace-boite);
+}

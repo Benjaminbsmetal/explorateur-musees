@@ -1,0 +1,41 @@
+/* Défi de la semaine 10 - Névé, la page de lancement d'une tente : la feuille de style. */
+
+/* Fourni : la police du texte et des titres, rangée dans le dossier fonts */
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/InstrumentSans-Variable-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+/* Fourni : la police à chasse fixe, pour les étiquettes et les chiffres */
+@font-face {
+  font-family: "Geist Mono";
+  src: url("fonts/GeistMono-Variable-latin.woff2") format("woff2");
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+/* Fourni : les couleurs et les espaces du guide de style */
+:root {
+  --couleur-fond: #101317;
+  --couleur-surface: #191e24;
+  --couleur-trait: #2c343d;
+  --couleur-contour: #66727d;
+  --couleur-texte: #eef2f4;
+  --couleur-doux: #a3aeb8;
+  --couleur-accent: #ff6b35;
+  --couleur-sur-accent: #101317;
+  --espace-s: 0.5rem;
+  --espace-m: 1rem;
+  --espace-l: 2rem;
+  --espace-xl: 4rem;
+  --rayon: 1.25rem;
+}
+
+/* Fourni : les tailles comptent les bordures */
+* {
+  box-sizing: border-box;
+}
+
+/* Palier 1 : écrivez vos règles sous cette ligne, une étape à la fois. */

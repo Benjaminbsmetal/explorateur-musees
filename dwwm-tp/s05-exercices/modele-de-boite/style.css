@@ -1,0 +1,29 @@
+:root{
+    --couleur-fond-boite: #f4efe4;/*rempli le contenu et le padding*/
+    --couleur-bordure: #1f2a37;/*La bordure*/
+
+}
+
+/*Le contenu et le padding*/
+/*La boite dans l'ordre int ver ext*/
+.boite{
+width: 20rem; /*contenu : 320px*/
+padding: 2rem; /*Padding : espace int de la boite qui prend le fond*/
+background-color: var(--couleur-fond-boite);
+border: solid 0.25rem var(--couleur-bordure);
+margin: 2rem; /*La marge : espace ext et transparent*/
+box-sizing: border-box;/*wigth comprend le padding et la bordure*/
+}
+/*La marge éloigne la boite des autres sans en faire partie*/
+
+/*Deux marges verticales qui se touchent*/
+.haut{
+    margin-bottom: 3rem;
+}
+
+.bas{
+    margin-top: 2rem;
+}/*les marges se supperposent. Entre deux blocs, la plus grande marge gagne sur les deux*/
+
+/*Pour les marges horizontales, les marges ne fusionnent jamais*/
+

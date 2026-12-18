@@ -1,0 +1,26 @@
+<!--Démonstration 7 : Cascade et héritage-->
+<!--Cours mardi s05-->
+<!--Objectif : Savoir quelle règle gagne-->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cascade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Qui gagne ?</h1>
+            <p id="message" class="note">Ce texte est visé par trois règles</p><!-- Un ID, ine classe, une balise p : les troissont le viser-->
+            <p class="rappel">Ce texte est visé deux fois</p><!--Pour le cas d'égalité-->
+        <section class="boite"><!--Le parent pour l'héritage-->
+            <p>Je suis l'enfant de la boite</p><!--L'enfant :caucune règle ne le vise directement-->
+        </section>
+
+    </main> 
+
+        
+    
+</body>
+</html>

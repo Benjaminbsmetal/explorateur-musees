@@ -1,0 +1,51 @@
+:root{
+    --couleur-fond-repere: #f7aa02;
+    --espace-3: 1rem;
+}
+
+/*Etape : inline, la valeur par défaut d'un span*/
+/*span de la 1ère phrase*/
+.mot{
+    background-color: var(--couleur-fond-repere);
+    width: 20rem;
+    height: 4rem;
+    margin-top: 4rem;
+}
+
+/*Etape : inline-block , on peut agir sur le bloc*/
+.badge{
+    background-color: var(--couleur-fond-repere);
+    display: inline-block;
+    width: 8rem;
+    padding: var(--espace-3);
+}
+
+/*Etape : block*/
+.bloc{
+    background-color: var(--couleur-fond-repere);
+    display: block;
+    padding: var(--espace-3);
+}
+
+/*Etape : none*/
+/*1er paragraphe caché*/
+.cache{
+display: none;
+}
+
+/*Etape : la difference avec visibility*/
+/*Le 2ème paragraphe est caché*/
+.invisible{
+    visibility: hidden; /*invisible pour les lecteurs mais garde sa place*/
+}
+
+/*Quand les utiliser, quel cas, quelle valeur : 
+|CAS                                          |VALEUR               |
+|Un bloc sur sa propre ligne                  |block                |
+|Un lien dont toute la zone est cliquable     |block                |
+|Un mot dans une phrase, sans réglage de boite|inline               |
+|Un bouton ou un badge dans une ligne         |inline-block         |
+|Enlever de la page ou de l'accessibilite     |none                 |
+|Cacher en gardant la place                  |visibilityhidden      |
+|Mettre les boites cote a cote               |flex, grid            |
+*/

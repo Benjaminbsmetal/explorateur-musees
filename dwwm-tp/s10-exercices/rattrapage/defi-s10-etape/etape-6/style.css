@@ -1,0 +1,192 @@
+/* Défi de la semaine 10 - Névé, la page de lancement d'une tente : la feuille de style. */
+
+/* Fourni : la police du texte et des titres, rangée dans le dossier fonts */
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/InstrumentSans-Variable-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+/* Fourni : la police à chasse fixe, pour les étiquettes et les chiffres */
+@font-face {
+  font-family: "Geist Mono";
+  src: url("fonts/GeistMono-Variable-latin.woff2") format("woff2");
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+/* Fourni : les couleurs et les espaces du guide de style */
+:root {
+  --couleur-fond: #101317;
+  --couleur-surface: #191e24;
+  --couleur-trait: #2c343d;
+  --couleur-contour: #66727d;
+  --couleur-texte: #eef2f4;
+  --couleur-doux: #a3aeb8;
+  --couleur-accent: #ff6b35;
+  --couleur-sur-accent: #101317;
+  --espace-s: 0.5rem;
+  --espace-m: 1rem;
+  --espace-l: 2rem;
+  --espace-xl: 4rem;
+  --rayon: 1.25rem;
+}
+
+/* Fourni : les tailles comptent les bordures */
+* {
+  box-sizing: border-box;
+}
+
+/* Palier 1 : écrivez vos règles sous cette ligne, une étape à la fois. */
+
+/* La page : le fond sombre, le texte clair */
+body {
+  /* Pas de marge autour de la page */
+  margin: 0;
+  /* Le fond graphite */
+  background-color: var(--couleur-fond);
+  /* Le texte blanc glacier */
+  color: var(--couleur-texte);
+  /* La police du texte, sinon celle du système */
+  font-family: "Instrument Sans", sans-serif;
+  /* 17 px : un texte confortable */
+  font-size: 1.0625rem;
+  /* Un interligne confortable */
+  line-height: 1.55;
+}
+
+/* Le contenu : 80rem au plus, centré */
+.page {
+  /* La plus grande largeur */
+  max-width: 80rem;
+  /* Centré dans la page */
+  margin: 0 auto;
+  /* Un peu d'air sur les côtés */
+  padding: 0 var(--espace-m);
+}
+
+/* La page de la carte : de l'air en haut et en bas */
+.page-carte {
+  /* 64 px au-dessus */
+  padding-top: var(--espace-xl);
+  /* 64 px en dessous */
+  padding-bottom: var(--espace-xl);
+}
+
+/* La carte seule : un cadre sombre, aux coins arrondis */
+.carte-seule {
+  /* 24rem de large au plus */
+  max-width: 24rem;
+  /* Centrée dans la page */
+  margin: 0 auto;
+  /* Ce qui dépasse des coins arrondis est caché (R6) */
+  overflow: hidden;
+  /* Un bord fin */
+  border: 1px solid var(--couleur-trait);
+  /* Les coins arrondis : 20 px */
+  border-radius: var(--rayon);
+  /* Un fond un peu plus clair que la page */
+  background-color: var(--couleur-surface);
+}
+
+/* Les images : un bloc, jamais plus large que le parent */
+img {
+  /* block : pas d'espace sous l'image */
+  display: block;
+  /* Jamais plus large que son parent */
+  max-width: 100%;
+}
+
+/* La photo d'une carte : coupée sans être déformée */
+.carte-image {
+  /* Toute la largeur de la carte */
+  width: 100%;
+  /* Une hauteur fixe : 15rem, comme dans la mosaïque */
+  height: 15rem;
+  /* cover : remplit le cadre, sans déformer (R6) */
+  object-fit: cover;
+}
+
+/* Seule, la carte a une photo un peu plus haute */
+.carte-seule .carte-image {
+  /* 16rem de haut */
+  height: 16rem;
+}
+
+/* Le texte de la carte : de l'air autour */
+.carte-texte {
+  /* 16 px en haut et sur les côtés, 32 px en bas */
+  padding: var(--espace-m) var(--espace-m) var(--espace-l);
+}
+
+/* L'étiquette : en police à chasse fixe */
+.carte-etiquette {
+  /* Seulement 8 px de marge, en dessous */
+  margin: 0 0 var(--espace-s);
+  /* La police à chasse fixe */
+  font-family: "Geist Mono", monospace;
+  /* 13,6 px */
+  font-size: 0.85rem;
+}
+
+/* Le titre de la carte */
+.carte-titre {
+  /* Seulement 8 px de marge, en dessous */
+  margin: 0 0 var(--espace-s);
+  /* 21,6 px */
+  font-size: 1.35rem;
+  /* Un interligne serré */
+  line-height: 1.2;
+  /* Donné : les lettres un peu plus serrées */
+  letter-spacing: -0.02em;
+}
+
+/* Les paragraphes du texte : en gris doux */
+.carte-texte p {
+  /* Pas de marge au-dessus */
+  margin-top: 0;
+  /* Le gris doux */
+  color: var(--couleur-doux);
+}
+
+/* Les liens : la couleur du texte autour */
+a {
+  /* inherit : la couleur de son parent */
+  color: inherit;
+}
+
+/* Le lien de la carte : souligné en orange */
+.carte-lien {
+  /* Semi-gras */
+  font-weight: 600;
+  /* Donné : le trait du soulignement, en orange */
+  text-decoration-color: var(--couleur-accent);
+  /* Donné : le trait un peu plus bas sous le texte */
+  text-underline-offset: 0.25em;
+  /* La couleur change en 200 ms (R5) */
+  transition: color 200ms ease;
+}
+
+/* La souris sur le lien : il devient orange (R4) */
+.carte-lien:hover {
+  /* L'orange balise */
+  color: var(--couleur-accent);
+}
+
+/* Le clavier : un contour orange, bien visible */
+a:focus-visible {
+  /* Le contour : 3 px, orange */
+  outline: 3px solid var(--couleur-accent);
+  /* L'écart entre le lien et le contour */
+  outline-offset: 3px;
+}
+
+/* Le visiteur a demandé moins d'animations (R5) */
+@media (prefers-reduced-motion: reduce) {
+  /* Le lien : plus de transition */
+  .carte-lien {
+    /* none : le changement est immédiat */
+    transition: none;
+  }
+}

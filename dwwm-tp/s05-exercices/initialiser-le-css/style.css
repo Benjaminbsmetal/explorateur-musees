@@ -1,0 +1,75 @@
+/*ETAPE 1, SANS AUCUN CSS*/
+/*LE NAVIGATEUR APPLIQUE DEJA SA PROPRE FEUILLE DE STYLE/
+/*VOUS DEVEZ VOIR DANS F12, PANNEAU STYLE, LA MENTION USER AGENT STYLESHEET (FEUILLE DE STYLE DU NAVIGATEUR) : 
+BODY : MARGIN 8PX, UN LISERE BLANC TOUT AUTOUR
+H1 : GRANDES MARGES. UL: RETRAIT A GAUCHE DE 40PX. CHAMP ET BOUTON : POLICE PLUS PETITE, 13,33PX
+SOUS L'IMAGE : 4PX DE VIDE DANS LE CADRE, CAR UNE IMAGE SE POSE SUR LA LIGNE DE TEXTE*/
+
+
+/*ETAPE 2, L'ANCIENNE METHODE, "TOUT A ZERO"*/
+/*TAPEZ CES TROIS LIGNES, PUIS REGARDEZ*/
+/*
+/*{
+    margin:0;
+    padding:0;
+}*/
+/*vous devez voir les puces sortent de la page par la gauche, le bouton et le champ sont ecrases. On a tout retire, meme ce qui servait, et il faut tout remettre. Effacer cette ligne
+L espace sous l'image et les polices, eux, n'ont pas change : le probleme reste entier*/
+
+
+/*ETAPE 3 : INITIALISATION MINIMALE. ON NE CHANGE QUE CE QUI GENE VRAIMENT*/
+/*Tous les elements et ce que le CSS peut gener*/
+
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+
+
+body{
+    margin:0;/retire les 8px : c'est nous qui decidons de ce bord/
+    line-height: 1.5;/un interline confortable, herite par tout le texte/ 
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;/la police du systeme, heritee par le texte/
+}
+
+img{
+    display: block; /*Plus sur la ligne de texte : le vide disparait*/
+    max-width: 100%; /*Jamais plus large que son parent : pas de débordement sur téléphone*/
+}
+
+/*Champ ets rt boutons n'héritent pas de la police par défaut*/
+input, button{
+    font: inherit;
+}
+
+/*Etape 4 : les variables d'espace*/
+:root{
+--expace-3: 1rem; /*Ecart courant*/
+--espacce-4: 1.5rem;
+--couleur-cadre: #d9d4c7;
+}
+
+/*Etape 5 : on remet les espace là ou on les veut*/
+main{
+    padding: var(--espacce-4);
+}
+
+h1, ul, p, .cadre{
+    margin-top: 0; /*Plus de marge en haut*/
+    margin-bottom: var(--expace-3); /*Le meme écart sous chacun*/
+}
+
+ul{
+    padding-left: var(--expace-3);
+}
+
+.cadre{
+    background-color: var(--couleur-cadre); /*Rend visible l'absence de vide*/
+}
+
+/*
+1- Le navigateur a déja ses styles
+2- Ne remetez pas tout à zero.
+3- On pose nous meme les espaces et autre viaa les variables.
+*/
